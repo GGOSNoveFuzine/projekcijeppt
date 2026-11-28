@@ -8,7 +8,8 @@
     "deckSlug": "ena-bocna-stopnica",
     "deckStart": null,
     "duration": "1:51",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -19,7 +20,8 @@
     "deckSlug": "iz-narisa-do-l-telesa",
     "deckStart": null,
     "duration": "2:04",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -30,7 +32,8 @@
     "deckSlug": "stopnica",
     "deckStart": null,
     "duration": "2:22",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -41,7 +44,8 @@
     "deckSlug": "dva-razlicno-visoka-vrhova",
     "deckStart": null,
     "duration": "2:20",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -52,7 +56,8 @@
     "deckSlug": "spodnja-zareza",
     "deckStart": null,
     "duration": "2:21",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -63,7 +68,8 @@
     "deckSlug": "ena-posevnina",
     "deckStart": null,
     "duration": "1:50",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -74,7 +80,8 @@
     "deckSlug": "nesimetricna-dvokapnica",
     "deckStart": null,
     "duration": "1:41",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -85,7 +92,8 @@
     "deckSlug": "polici-z-nasprotnima-posevninama",
     "deckStart": null,
     "duration": "2:24",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "izris-po-narisu",
@@ -96,7 +104,8 @@
     "deckSlug": "iz-narisa-do-l-telesa-prvotni-prikaz",
     "deckStart": null,
     "duration": "1:28",
-    "size": 720
+    "size": 720,
+    "videoAvailable": false
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -107,7 +116,8 @@
     "deckSlug": "nizek-kvader",
     "deckStart": 1,
     "duration": "1:25",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -118,7 +128,8 @@
     "deckSlug": "nizek-kvader",
     "deckStart": 6,
     "duration": "1:26",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -129,7 +140,8 @@
     "deckSlug": "nizek-kvader",
     "deckStart": 11,
     "duration": "1:27",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -140,7 +152,8 @@
     "deckSlug": "ena-stopnica-od-spredaj",
     "deckStart": null,
     "duration": "1:54",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -151,7 +164,8 @@
     "deckSlug": "ena-stopnica-od-zadaj",
     "deckStart": null,
     "duration": "1:57",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -162,7 +176,8 @@
     "deckSlug": "ena-stopnica-z-leve",
     "deckStart": null,
     "duration": "1:54",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -173,7 +188,8 @@
     "deckSlug": "klin-od-spredaj",
     "deckStart": null,
     "duration": "1:14",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -184,7 +200,8 @@
     "deckSlug": "klin-od-zadaj",
     "deckStart": null,
     "duration": "1:14",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -195,7 +212,8 @@
     "deckSlug": "klin-z-leve",
     "deckStart": null,
     "duration": "1:14",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -206,7 +224,8 @@
     "deckSlug": "prisekan-zgornji-rob-od-spredaj",
     "deckStart": null,
     "duration": "1:44",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -217,7 +236,8 @@
     "deckSlug": "prisekan-zgornji-rob-od-zadaj",
     "deckStart": null,
     "duration": "1:37",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -228,7 +248,8 @@
     "deckSlug": "prisekan-zgornji-rob-z-leve",
     "deckStart": null,
     "duration": "1:44",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -239,7 +260,8 @@
     "deckSlug": "most-od-spredaj",
     "deckStart": null,
     "duration": "2:20",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -250,7 +272,8 @@
     "deckSlug": "most-z-leve",
     "deckStart": null,
     "duration": "2:20",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -261,7 +284,8 @@
     "deckSlug": "most-od-zgoraj",
     "deckStart": null,
     "duration": "2:20",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -272,7 +296,8 @@
     "deckSlug": "klin-med-policama-od-spredaj",
     "deckStart": null,
     "duration": "2:03",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -283,7 +308,8 @@
     "deckSlug": "klin-med-policama-od-zadaj",
     "deckStart": null,
     "duration": "2:05",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -294,7 +320,8 @@
     "deckSlug": "klin-med-policama-od-zgoraj",
     "deckStart": null,
     "duration": "2:03",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -305,7 +332,8 @@
     "deckSlug": "enojni-portal-od-spredaj",
     "deckStart": null,
     "duration": "2:23",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -316,7 +344,8 @@
     "deckSlug": "enojni-portal-z-leve",
     "deckStart": null,
     "duration": "2:23",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -327,7 +356,8 @@
     "deckSlug": "enojni-portal-od-zadaj-na-glavo",
     "deckStart": null,
     "duration": "2:23",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -338,7 +368,8 @@
     "deckSlug": "nizek-okvir-od-zgoraj",
     "deckStart": null,
     "duration": "2:24",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -349,7 +380,8 @@
     "deckSlug": "nizek-okvir-od-spredaj",
     "deckStart": null,
     "duration": "2:24",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   },
   {
     "group": "po-vrtljivem-telesu",
@@ -360,6 +392,7 @@
     "deckSlug": "nizek-okvir-z-leve-in-zasuk",
     "deckStart": null,
     "duration": "2:26",
-    "size": 1440
+    "size": 1440,
+    "videoAvailable": true
   }
 ]
